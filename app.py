@@ -13,11 +13,11 @@ def create_user(user: UserCreate):
     return user
 
 sample_products = [
-    {"product_id": 123, "name": "Smartphone", "category": "Electronics", "price": 599.99},
-    {"product_id": 456, "name": "Phone Case", "category": "Accessories", "price": 19.99},
-    {"product_id": 789, "name": "Iphone", "category": "Electronics", "price": 1299.99},
-    {"product_id": 101, "name": "Headphones", "category": "Accessories", "price": 99.99},
-    {"product_id": 202, "name": "Smartwatch", "category": "Electronics", "price": 299.99}
+    {"product_id": 123, "name": "shokolad", "category": "Electronics", "price": 599},
+    {"product_id": 456, "name": "Phone Case", "category": "Accessories", "price": 2099},
+    {"product_id": 789, "name": "banan", "category": "Electronics", "price": 1200.11},
+    {"product_id": 101, "name": "iphone", "category": "Accessories", "price": 999},
+    {"product_id": 202, "name": "tv", "category": "Electronics", "price": 2999}
 ]
 
 @app.get("/products/search")
